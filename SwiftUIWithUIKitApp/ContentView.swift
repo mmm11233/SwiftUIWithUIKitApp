@@ -1,21 +1,18 @@
-//
-//  ContentView.swift
-//  SwiftUIWithUIKitApp
-//
-//  Created by Mariam Joglidze on 26.08.25.
-//
-
 import SwiftUI
 
 struct ContentView: View {
     var body: some View {
-        VStack {
-            Image(systemName: "globe")
-                .imageScale(.large)
-                .foregroundStyle(.tint)
-            Text("Hello, world!")
+        VStack(spacing: 40) {
+            Text("Greeting from SwiftUI")
+                .font(.largeTitle)
+                .padding()
+
+            MyUIKitWrapper()
+                .frame(height: 180)
+                .cornerRadius(14)
+                .shadow(radius: 6)
+                .padding()
         }
-        .padding()
     }
 }
 
